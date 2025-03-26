@@ -7,8 +7,9 @@ sudo passwd root
 ```
 
 ## 2. Remove Autologin
-**remove** ```bash--autologin root``` **from** ```bash/etc/systemd/system/container-getty@1.service.d/override.conf```
+**remove** ```--autologin root``` **from** ```/etc/systemd/system/container-getty@1.service.d/override.conf```
 
 ## 3. Reboot Machine
 ```bash 
 reboot
+```
