@@ -13,3 +13,20 @@ sudo passwd root
 ```bash 
 reboot
 ```
+
+
+Alpine: 
+## 1. set the root password 
+```bash
+passwd root
+```
+
+## 2. Remove Autologin
+```bash
+rm -rf /etc/local.d/autologin.start 
+```
+
+## 3. Reboot Machine
+```bash 
+reboot
+```
