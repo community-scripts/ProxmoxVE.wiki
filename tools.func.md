@@ -71,6 +71,7 @@ PG_VERSION=15 install_postgresql
 
 ### Description
 
+`install_mariadb()`:
 
 - Detecting the current version of MariaDB (if installed)
 - Upgrading to the latest version if needed
