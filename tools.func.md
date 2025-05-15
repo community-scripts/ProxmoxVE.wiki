@@ -1,6 +1,6 @@
 # This page describes all helper functions defined in `misc/tools.func`
 
-The tools.func file is automatically sourced and can be used in all $APP-install.sh files.
+The tools.func file is automatically sourced and can be used in all **$APP-install.sh** files.
 
 ## `install_node_and_modules` Bash Function
 
