@@ -80,7 +80,7 @@ PG_VERSION=15 install_postgresql
 - Installing the MariaDB packages
 
 
-## Usage
+### Usage
 
 ```bash
 install_mariadb
