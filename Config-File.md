@@ -43,7 +43,7 @@ If any values are missing in your config file, the script will fall back to defa
 | `CORE_COUNT` | Number of CPU cores |
 | `RAM_SIZE` | RAM size in MiB |
 | `BRG` | Bridge name (e.g., `vmbr0`) |
-| `NET` | IP address/CIDR (e.g., `192.168.0.1/24`) |
+| `NET` | IP address/CIDR (e.g., `192.168.0.1/24`) or Range (0.0.0.0/0-0.0.0.0/24 |
 | `GATE` | Gateway IP (e.g., `192.168.0.254`) |
 | `APT_CACHER_IP` | APT-cacher IP (e.g., `192.168.0.2`) |
 | `DISABLEIP6` | `yes` or `no` |
