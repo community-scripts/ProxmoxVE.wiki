@@ -180,7 +180,7 @@ You can set any of the environment variables below to customize the behavior:
 
 ```bash
 PHP_VERSION="8.3" PHP_APACHE="YES" PHP_FPM="NO" PHP_MEMORY_LIMIT="1G" install_php
-```bash
+```
 
 #### PHP Modules
 These modules are installed by default:
